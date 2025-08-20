@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "27329830667",
+    "project_id": "college-election-35d2b",
+    "storage_bucket": "college-election-35d2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27329830667:android:3c61f6223e9862d0eecc0e",
+        "android_client_info": {
+          "package_name": "com.example.college_election_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM0ipY3pqz3NTZSeoZOaQ7X6WX6fYxYAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
